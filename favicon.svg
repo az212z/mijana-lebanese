@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ميجانا">
+  <rect width="64" height="64" rx="14" fill="#3F4A2E"/>
+  <g fill="none" stroke="#D9A441" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 12c7 6 11 8 18 8-4 5-4 11 0 18-7 0-12 3-18 9-6-6-11-9-18-9 4-7 4-13 0-18 7 0 11-2 18-8Z" opacity=".55"/>
+  </g>
+  <path d="M22 40V26l10 8 10-8v14" fill="none" stroke="#F4ECDB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="46" r="2.2" fill="#C44536"/>
+</svg>
