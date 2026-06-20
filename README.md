@@ -49,3 +49,11 @@ npm i -D @playwright/test
 npx playwright install
 npx playwright test
 ```
+
+---
+## 🚀 النشر والاختبار
+- **الرابط:** https://az212z.github.io/mijana-lebanese/ · **المستودع:** https://github.com/az212z/mijana-lebanese
+- **الموشن التوقيعي:** مازة fan-out+أرابيسك + طبقة حياة محيطة (بارالاكس/جزيئات/توهّج) — transform/opacity 60fps، يحترم prefers-reduced-motion.
+- **Playwright:** ✅ status 200، صفر أخطاء console، قائمة جوال ملء الشاشة، لا تمرير أفقي، صفر صور مكسورة.
+- **Lighthouse:** الأداء 76 · الوصولية 100 · أفضل الممارسات 100 · SEO 100
+- **التقييم (قوقل):** 4.1 (2,906) · **المنطقة:** الدمام · **Backend:** غير مربوط. **الصور:** حقيقية من خرائط قوقل، **مُحسّنة احترافيًا** (سطوع/تباين/تشبّع/حدّة) ومُنقّاة بصريًا.
